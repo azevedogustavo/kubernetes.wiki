@@ -65,7 +65,7 @@ sudo kubeadm init --pod-network-cidr 192.168.0.0/24 --apiserver-advertise-addres
 ```
 Onde --pod-network-cidr é a rede que será usada no cluster
 <p>
---apiserver-advertise-address=192.168.0.36 é o IP do cluster na rede
+Onde --apiserver-advertise-address=192.168.0.36 é o IP do cluster na rede
 <p>
 Após isso, será gerado um token junto a um comando de join, para os nós workers entrarem na rede do cluster.
 <p>
