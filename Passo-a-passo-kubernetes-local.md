@@ -80,7 +80,7 @@ Para o nó worker ingressar no cluseter, o token junto ao comando deve ser execu
 sudo kubeadm join 192.168.0.36:6443 --token ef9quw.bri66uecwcdaywxv --discovery-token-ca-cert-hash sha256:20691412fc34d4effe5dc8c71da336929c91a2d60796ae079d4f63dcd516c2f9
 ```
 <p>
-Após isso, você pode checar se os nós workers fazem parte do cluster excutando o comando no nó master. Não esqueça que o nome do host dos nós devem ser diferentes:
+Após isso, você pode checar se os nós workers fazem parte do cluster excutando o comando no nó master. Não esqueça que o nome do host dos nós devem ser diferentes, caso contrário ao ingressar no cluster retornará erro:
 
 ```
 kubectl get nodes
