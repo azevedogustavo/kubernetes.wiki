@@ -41,7 +41,7 @@ chmod +x install-docker-ubuntu18.04.sh
 ./install-docker-ubuntu18.04.sh
 ```
 ## Kubernetes
-Para a instalação do kubernetes, também criei um script para facilitar a sua vida no passo a passo. Os comandos utilizados são os mesmos do script do docker
+Para a instalação do kubernetes, também criei um script para facilitar a vida no passo a passo. Os comandos utilizados são os mesmos do script do docker
 ```
 chmod +x install-kubernetes.sh
 ```
