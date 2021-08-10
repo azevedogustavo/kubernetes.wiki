@@ -47,7 +47,7 @@ chmod +x install-kubernetes.sh
 ./install-kubernetes.sh
 ```
 
-## Configuração do kubernetes
+## Configuração do kubernetes nó master
 
 Após o processo de instalação ser igual para todos os nós, a partir de agora iremos diferenciar o nó master e os wokers. Por isso esses passos deve ocorrer penas no nó master.
 <p>
@@ -67,6 +67,7 @@ Onde --pod-network-cidr é a rede que será usada no cluster
 <p>
 Após isso será gerado um token junto a um comando de join, para os nós workers entrarem na rede do cluster, no meu caso foi:
 <p>
+## Configuração do kubernetes nó worker
 sudo kubeadm join 192.168.0.36:6443 --token ef9quw.bri66uecwcdaywxv --discovery-token-ca-cert-hash sha256:20691412fc34d4effe5dc8c71da336929c91a2d60796ae079d4f63dcd516c2f9
 <p>
 Após isso, você pode checar se os nós workers fazem parte do cluster excutando o comando no nó master:
