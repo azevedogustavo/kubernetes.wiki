@@ -59,6 +59,8 @@ Vamos instalar um "plugin" chamado weave, para a interface de rede dos nós para
 kubectl apply -f "https://cloud.weave.works/k8s/net?k8s-version=$(kubectl version | base64 | tr -d '\n')"
 ```
 Após a instalação do weave no nó master você precisa iniciar interface do cluster no nó master, rodando o seguinte comando:
+<p> 
+Lembre-se de que a rede escolhida é 192.168.0.0 pois é a minha rede local.
 
  ```
 sudo kubeadm init --pod-network-cidr 192.168.0.0/24 --apiserver-advertise-address=192.168.0.36
