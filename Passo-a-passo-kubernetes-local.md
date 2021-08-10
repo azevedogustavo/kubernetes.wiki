@@ -1,11 +1,13 @@
 # Breve introdução
-Primeiramente usei o [Vagrant](https://www.vagrantup.com/intro), o Vagrant é um provisionador de máquinas virtuais que utiliza softwares de virtualização, como o virtual box no meu caso. Já o [kubernetes](https://v1-17.docs.kubernetes.io/docs/home/) é um sistema de orquestração de contêineres open-source que automatiza a implantação, o dimensionamento e a gestão de aplicações em contêineres. E os contêineres que vamos usar é o docker.
+Primeiramente usei o [Vagrant](https://www.vagrantup.com/intro), o Vagrant é um provisionador de máquinas virtuais que utiliza softwares de virtualização, como o virtual box no meu caso. Já o [kubernetes](https://v1-17.docs.kubernetes.io/docs/home/) é um sistema de orquestração de contêineres open-source que automatiza a implantação, o dimensionamento e a gestão de aplicações em contêineres. E os contêineres que vamos usar será o docker.
 <p>
 Para gerar um arquivo de provisionamento, o nome desse arquivo deve ser chamado de Vagrantfile, esse arquivo pode ser criado manualmente ou pelo comando: 
 
 ```
 vagrant init
 ```
+Todas as máquinas provisionadas necessárias, instalação de docker e kubernetes possuem um arquivo pronto para serem utilizados para deixar o passo a passo inda mais fácil de realizado.
+
 ## instalação do virtualbox e vagrant
 ```
 sudo apt install virtualbox vagrant -y
