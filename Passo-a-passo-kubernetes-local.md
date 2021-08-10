@@ -65,10 +65,14 @@ Onde --pod-network-cidr é a rede que será usada no cluster
 <p>
 --apiserver-advertise-address=192.168.0.36 é o IP do cluster na rede
 <p>
-Após isso será gerado um token junto a um comando de join, para os nós workers entrarem na rede do cluster, no meu caso foi:
-<p>
+Após isso, será gerado um token junto a um comando de join, para os nós workers entrarem na rede do cluster.
+
+
 ## Configuração do kubernetes nó worker
+Para o nó worker ingressar no cluseter, o token junto ao comando deve ser executado em cada nó worker.
+```
 sudo kubeadm join 192.168.0.36:6443 --token ef9quw.bri66uecwcdaywxv --discovery-token-ca-cert-hash sha256:20691412fc34d4effe5dc8c71da336929c91a2d60796ae079d4f63dcd516c2f9
+```
 <p>
 Após isso, você pode checar se os nós workers fazem parte do cluster excutando o comando no nó master:
 
