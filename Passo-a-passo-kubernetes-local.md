@@ -75,7 +75,7 @@ sudo kubeadm join 192.168.0.36:6443 --token ef9quw.bri66uecwcdaywxv --discovery-
 
 
 ## Configuração do kubernetes nó worker
-Para o nó worker ingressar no cluseter, o token junto ao comando deve ser executado em cada nó worker.
+Para o nó do **meu** worker ingressar no cluseter, o token junto ao comando deve ser executado em cada nó worker. Lembre-se de que esse token foi gerado para meu cluster da minha rede
 ```
 sudo kubeadm join 192.168.0.36:6443 --token ef9quw.bri66uecwcdaywxv --discovery-token-ca-cert-hash sha256:20691412fc34d4effe5dc8c71da336929c91a2d60796ae079d4f63dcd516c2f9
 ```
