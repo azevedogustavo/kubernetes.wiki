@@ -71,5 +71,5 @@ Instalation, configuration & validation:
 Troubleshooting:
 	- Application Failure
 	- control PLane Failure
-	- Worker nde Failure
+	- Worker node Failure
 	- networking
